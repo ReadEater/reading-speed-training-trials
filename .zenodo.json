@@ -1,0 +1,31 @@
+{
+    "upload_type": "dataset",
+    "title": "Reading speed before and after training: 86 published studies",
+    "creators": [
+        {
+            "name": "Damian, Andrew",
+            "affiliation": "ReadEater",
+            "orcid": "0009-0005-1265-951X"
+        }
+    ],
+    "description": "<p>Reading speed before and after training in 86 published trials and cohort studies, 2004 to 2026, with a DOI for every study. Each row gives the type of training, who was trained, the study design and both speeds in words per minute.</p>\n<p>Edition 2026-12. Author: Andrew Damian. Published by <a href=\"https://readeater.com/\">ReadEater</a>. Source page: <a href=\"https://readeater.com/techniques/research\">https://readeater.com/techniques/research</a></p>\n<h2>Main results</h2>\n<p>Across 86 studies, the median change in reading speed from before to after training was 29.6%. Single studies ranged from a drop of 42.9% to a gain of 154.2%.</p>\n<table>\n<thead>\n<tr>\n<th>What readers practised</th>\n<th>Studies</th>\n<th>Median change</th>\n<th>Lowest to highest</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Reading programme or instruction</td>\n<td>24</td>\n<td>34.1%</td>\n<td>−42.9% to 85.1%</td>\n</tr>\n<tr>\n<td>Vision rehabilitation</td>\n<td>23</td>\n<td>22.2%</td>\n<td>0.1% to 103.2%</td>\n</tr>\n<tr>\n<td>Speed-reading or skimming instruction</td>\n<td>9</td>\n<td>61.3%</td>\n<td>16.6% to 121.6%</td>\n</tr>\n<tr>\n<td>Timed reading</td>\n<td>6</td>\n<td>39.3%</td>\n<td>15.0% to 49.0%</td>\n</tr>\n<tr>\n<td>Repeated reading</td>\n<td>5</td>\n<td>28.0%</td>\n<td>25.2% to 51.2%</td>\n</tr>\n<tr>\n<td>Perceptual learning</td>\n<td>5</td>\n<td>55.4%</td>\n<td>28.4% to 154.2%</td>\n</tr>\n</tbody>\n</table>\n<p>Study design matters. The 7 randomised studies had a median change of 22.2%, against 32.1% in the 58 trials that were not randomised and 40.2% in the 19 cohorts. The other 2 studies were randomised crossover trials.</p>\n<p>These figures compare the same groups before and after training. They do not show how much of the change the training caused, and they say nothing about comprehension.</p>\n<h2>Columns in <code>trials.csv</code></h2>\n<p>One row is one group of readers in one study.</p>\n<ul>\n<li><code>year</code>, <code>title</code>, <code>doi</code>, <code>source_url</code>: the published study.</li>\n<li><code>design</code>: randomised, randomised crossover, trial that was not randomised, or cohort. Taken from the study record, not graded for quality.</li>\n<li><code>training_type</code>: our grouping of what readers practised. <code>training_name</code> is the name closest to the one used in the study.</li>\n<li><code>readers</code>: who was trained.</li>\n<li><code>speed_before</code>, <code>speed_after</code>: the group's mean or median reading speed, in the unit given in <code>unit</code>.</li>\n<li><code>change_pct</code>: calculated from the two speeds.</li>\n</ul>\n<p><code>summary.csv</code> gives the median, lowest and highest change for every grouping with at least five studies.</p>\n<h2>How the studies were chosen</h2>\n<ol>\n<li>We started from the ReadEater library of studies about reading. A language model had read each paper and recorded reading speed before and after.</li>\n<li>We kept trials and cohort studies that trained readers and reported both speeds, between 20 and 1,000 words per minute.</li>\n<li>A script checked that both numbers appear in the text of the paper next to a words-per-minute unit.</li>\n<li>The passage around the numbers in every remaining paper was then reviewed with an AI assistant. We removed rows where the numbers belonged to a control group, a device, a single reader, one passage read twice, or something other than reading.</li>\n<li>We removed studies without a working DOI.</li>\n</ol>\n<p>No second person coded the studies independently. If a row matters for your work, open the paper. Corrections are welcome through the website.</p>\n<h2>How to read the numbers</h2>\n<ul>\n<li><strong>Not a systematic review.</strong> The library is broad but not complete, and studies that report speed in other units are missing.</li>\n<li><strong>Before and after only.</strong> Control groups are not included, so the change is not the effect of the training. Children in school also read faster simply because months pass.</li>\n<li><strong>Published studies.</strong> Trials that worked are published more often than those that did not.</li>\n<li><strong>Do not compare speeds across rows.</strong> Studies differ in language, text, age and method. Some count only correctly read words aloud, others measure silent reading.</li>\n<li><strong>Speed is not understanding.</strong> This edition does not record comprehension, because our automatic notes on it were not reliable enough to publish.</li>\n</ul>\n<h2>Files</h2>\n<ul>\n<li><code>trials.csv</code>: 86 rows, 12 columns</li>\n<li><code>summary.csv</code>: 15 rows, 6 columns</li>\n</ul>\n<h2>License and citation</h2>\n<p><a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Please credit the source with a link:</p>\n<blockquote>\n<p>Andrew Damian, ReadEater (2026). Reading speed before and after training: 86 published studies. Edition 2026-12. <a href=\"https://readeater.com/techniques/research\">https://readeater.com/techniques/research</a> <a href=\"https://doi.org/10.5281/zenodo.25626812\">https://doi.org/10.5281/zenodo.25626812</a></p>\n</blockquote>",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "version": "2026.12",
+    "language": "eng",
+    "keywords": [
+        "reading speed",
+        "reading fluency",
+        "speed reading",
+        "repeated reading",
+        "extensive reading",
+        "low vision rehabilitation",
+        "evidence synthesis"
+    ],
+    "related_identifiers": [
+        {
+            "identifier": "https://readeater.com/techniques/research",
+            "relation": "isDocumentedBy"
+        }
+    ]
+}
