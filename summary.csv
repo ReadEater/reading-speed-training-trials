@@ -1,0 +1,16 @@
+grouped_by,group,studies,median_change_pct,lowest_change_pct,highest_change_pct
+all,all studies,86,29.6,-42.9,154.2
+training_type,reading programme or instruction,24,34.1,-42.9,85.1
+training_type,vision rehabilitation,23,22.2,0.1,103.2
+training_type,speed-reading or skimming instruction,9,61.3,16.6,121.6
+training_type,timed reading,6,39.3,15.0,49.0
+training_type,repeated reading,5,28.0,25.2,51.2
+training_type,perceptual learning,5,55.4,28.4,154.2
+readers,primary school,24,29.5,-42.9,85.1
+readers,low vision or brain injury,23,22.2,0.1,103.2
+readers,university,22,30.9,1.9,62.8
+readers,secondary school,8,42.2,-3.0,121.6
+readers,"adults, normal vision",6,38.2,11.9,154.2
+design,"trial, not randomised",58,32.1,-3.0,154.2
+design,cohort,19,40.2,-42.9,103.2
+design,randomised,7,22.2,13.2,55.4
